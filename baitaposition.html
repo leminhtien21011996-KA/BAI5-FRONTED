@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    header {
+        background: #EF5C00;
+        width: 100%;
+        height: 30px;
+        border-radius: 5px;
+        position: fixed;
+        z-index: 999;
+    }
+
+    th {
+        padding-top: 4px;
+        padding-left: 20px;
+        color: white;
+    }
+
+    .box-cha {
+        background: #CDCDCD;
+        width: 100%;
+        height: 1600px;
+        border-radius: 5px;
+        position: relative;
+    }
+
+    .box-con-1 {
+        background: #EF5C00;
+        width: 100px;
+        height: 40px;
+        border-radius: 5px;
+        text-align: center;
+        color: white;
+        padding-top: 20px;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+
+    .box-con-2 {
+        background: red;
+        width: 100px;
+        height: 40px;
+        color: white;
+        border-radius: 5px;
+        text-align: center;
+        padding-top: 20px;
+        position: absolute;
+        right: 20px;
+        top: 20px;
+
+    }
+
+    .box-con-3 {
+        background: blue;
+        width: 100px;
+        height: 40px;
+        color: white;
+        border-radius: 5px;
+        text-align: center;
+        padding-top: 20px;
+        position: absolute;
+        left: 40px;
+        bottom: 40px;
+
+    }
+
+    .box-con-4 {
+        background: green;
+        width: 100px;
+        height: 40px;
+        color: white;
+        border-radius: 5px;
+        text-align: center;
+        padding-top: 20px;
+        position: absolute;
+        right: 20px;
+        bottom: 20px;
+    }
+    .boxcha{
+        background: #10A3FF;
+        width: 95.7%;
+        height: 200px;
+        text-align: left;
+        padding-top: 65px;
+        padding-left: 40px;
+        padding-right: 40px;
+        border-radius: 5px;
+        color: white;
+        font-size: 20px;
+        position: relative;
+        overflow: hidden;
+    }
+    .boxcha::first-letter{
+        font-size: 40px;
+    }
+    .boxcha::first-line{
+        text-transform: uppercase;
+    }
+    .hotline{
+        background: green;
+        width: 55px;
+        height: 40px;
+        border-radius: 50px;
+        text-align: center;
+        padding-top: 14px;
+        position: fixed;
+        right: 30px;
+        bottom: 30px;
+        
+    }
+
+    .boxcha::before{
+        content: "";
+        background: rgb(64, 64, 161);
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: none ;
+        position: absolute;
+        opacity: 0.4;
+        top: 10px;
+        left: 10px;
+    }
+    .boxcha::after{
+         content: "";
+        background: rgb(64, 64, 161);
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: none ;
+        position: absolute;
+        opacity: 0.4;
+        right: -30px;
+        bottom: -30px;
+        
+    }
+    </style>
+
+
+<body>
+
+    <h2>Bài tập về position</h2>
+    <p><b>Yêu cầu : </b> Code các bõ dưới đây chú ý có cả bo góc cho các element</p>
+    <header>
+        <table>
+            <thead>
+                <tr>
+                    <th>Trang chủ</th>
+                    <th>Giới thiệu</th>
+                    <th>Sản Phẩm</th>
+                    <th>Tin tức </th>
+                    <th>Liên hệ</th>
+                </tr>
+            </thead>
+        </table>
+    </header>
+    <br>
+    <br>
+    <br>
+
+    <div class="box-cha">
+        <div class="box-con-1">1</div>
+        <div class="box-con-2">2</div>
+        <div class="box-con-3">3</div>
+        <div class="box-con-4">4</div>
+
+    </div>
+
+    <br>
+    <br>
+    <br>
+    <div class="boxcha">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eaque tenetur odio perferendis quas maiores. Non
+            maxime nobis ratione mollitia incidunt nesciunt quaerat veritatis eius corrupti. Ullam odit facere velit
+            deserunt.Lorem ipsum dolor sit amet consectetur, adipisicing elit. Unde sequi omnis incidunt nesciunt voluptas
+            molestias adipisci aliquid ullam, velit ut cupiditate, fugit rem consectetur ab laborum, cumque modi totam
+            nam! Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae nemo veniam similique illo labore repellendus sunt! Sunt cupiditate nemo, porro, aliquam alias accusantium, voluptas cum dicta ipsa fuga odit eaque? Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus fugiat omnis quam perferendis, deserunt quod molestias consequatur tempora voluptas totam ea facere maiores nemo voluptatem sequi sit, et veniam. Vel?
+
+         <div class="hotline"><i class="fa-solid fa-phone"></i></div>
+        </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .content {
+            background: #0065bb;
+            padding: 60px 30px;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .content::before{
+            content: "";
+            display: block;
+            width:120px;
+            height:120px;
+            background: #00000038;
+            border-radius: 50%;
+            position: absolute;
+            left: 20px;
+            top: 20px;
+
+
+
+        }
+        .content::after{
+            content: "";
+            display: block;
+            width:240px;
+            height:240px;
+            background: #00000038;
+            border-radius: 50%;
+            position: absolute;
+            right:  -50px;
+            bottom: -50px;
+        }
+
+        .content .iner-content {
+            color: white;
+            position: relative;
+            z-index: 1;
+
+        }
+
+        .content .iner-content::first-letter {
+            font-size: 40px;
+        }
+
+        .content .iner-content::first-line {
+            text-transform: uppercase;
+        }
+
+
+    </style>
+
+
+
+
+    <div class="content">
+        <div class="iner-content">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo commodi veniam esse delectus, est sapiente
+            impedit odit, necessitatibus laborum, vero doloremque? Sapiente sunt maxime, distinctio autem recusandae
+            consequatur laborum enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore, nemo omnis?
+            Exercitationem aspernatur explicabo pariatur adipisci soluta. Corrupti impedit architecto voluptates totam
+            aliquid modi repellat! Voluptates iste quis nulla ipsam. Lorem ipsum dolor sit amet consectetur, adipisicing
+            elit. Distinctio consequuntur dolorum dicta commodi nobis dolorem cupiditate culpa voluptatibus. Quaerat
+            aliquid dolores alias quam? Voluptas animi pariatur consequuntur omnis totam expedita. Lorem ipsum dolor sit
+            amet, consectetur adipisicing elit. Alias molestias laboriosam, ab fugit ducimus repudiandae eius libero
+            voluptatibus optio iste earum! Fuga dolor quo sequi dolore sapiente, officiis hic nulla. Lorem ipsum dolor,
+            sit amet consectetur adipisicing elit. Blanditiis ipsum nostrum deserunt repellendus beatae atque
+            perspiciatis vitae, itaque possimus animi pariatur, aut expedita. Quis perferendis optio eum deleniti eaque
+            doloribus?
+        </div>
+         
+    </div>
+
+</body>
+
+</html>
